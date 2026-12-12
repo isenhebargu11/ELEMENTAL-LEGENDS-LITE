@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "elemental_legends_lite",
+  "version": "1.0.0",
+  "name": "ELEMENTAL LEGENDS LITE",
+  "description": "A fantasy boss adventure mod.",
+  "authors": ["REDEN"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.reden.elementallegends.ElementalLegendsLite"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
